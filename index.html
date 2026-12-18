@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ZL4 Books</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">ZL4 Books</div>
+
+        <nav>
+            <a href="#">Catalogue</a>
+            <a href="#">Patrons</a>
+            <a href="#">Circulation</a>
+            <a href="#">Rapports</a>
+        </nav>
+
+        <button class="add-btn" id="ouvrirForm" type="button">+ Ajouter</button>
+    </header>
+
+
+    <!-- Contenu principal -->
+    <main>
+
+        <h1>Catalogue</h1>
+        <p class="description">
+            Consultez notre collection de livres
+        </p>
+
+
+        <!-- Recherche -->
+        <section class="search-section">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Rechercher par titre ou auteur..."
+            >
+
+        </section>
+
+
+        <!-- Liste des livres -->
+        <section>
+
+            <h2>Livres disponibles</h2>
+
+            <div id="livres"></div>
+
+        </section>
+
+
+        <!-- Ajouter un livre -->
+        <section class="ajouter cache" id="sectionAjout">
+
+            <h2>Ajouter un nouveau livre</h2>
+
+            <form id="formLivre">
+
+                <label>Titre</label>
+                <input
+                    type="text"
+                    id="titre"
+                    placeholder="Titre du livre"
+                >
+
+                <label>Auteur</label>
+                <input
+                    type="text"
+                    id="auteur"
+                    placeholder="Auteur"
+                >
+
+                <label>Année</label>
+                <input
+                    type="number"
+                    id="annee"
+                    placeholder="Année"
+                >
+
+                <label>Genre</label>
+                <input
+                    type="text"
+                    id="genre"
+                    placeholder="Genre"
+                >
+
+                <button type="submit">
+                    Ajouter le livre
+                </button>
+
+            </form>
+
+            <p id="message"></p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Lumina Library</p>
+    </footer>
+
+
+    <script src="scripte.js"></script>
+
+</body>
+
+</html>
+```
